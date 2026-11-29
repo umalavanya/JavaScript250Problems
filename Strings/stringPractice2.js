@@ -8,3 +8,4 @@ let str4 = "JavaScript" ;
 
 let str5 = "there is freedom in the democracy" ;
 console.log(str5) ;
+console.log(str6);
